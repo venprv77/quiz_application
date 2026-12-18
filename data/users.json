@@ -1,0 +1,13 @@
+[
+    {
+        "username": "ll",
+        "password_hash": "",
+        "scores": [
+            {
+                "quiz_title": "python",
+                "score": 1,
+                "total": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "what is python",
+        "questions": []
+    },
+    {
+        "id": 2,
+        "title": "Python Basics",
+        "questions": []
+    },
+    {
+        "id": 3,
+        "title": "python",
+        "questions": [
+            {
+                "question": "What is Python?",
+                "options": [
+                    "Programming Language",
+                    "Database",
+                    "Operating system",
+                    "Browser"
+                ],
+                "correct_answer": 1
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "basics of python",
+        "questions": [
+            {
+                "question": "what is python",
+                "options": [
+                    "what is python",
+                    "programming language"
+                ],
+                "correct_answer": 2
+            }
+        ]
+    }
+]
